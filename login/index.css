@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: 240 244 248;
+  --color-surface: 255 255 255;
+  --color-surface2: 248 250 252;
+  --color-sidebar: 15 42 82;
+  --color-ink: 15 23 42;
+  --color-muted: 100 116 139;
+  --color-line: 226 232 240;
+  --color-accent: 26 95 214;
+  --color-accent-dark: 29 78 216;
+  --color-gold: 191 149 63;
+}
+
+body {
+  background: rgb(var(--color-bg));
+  color: rgb(var(--color-ink));
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+
+.font-display {
+  font-family: 'Fraunces', serif;
+}
+
+.jan-code {
+  font-family: 'ui-monospace', 'SFMono-Regular', monospace;
+  font-size: 12px;
+  color: rgb(var(--color-muted));
+  background: rgb(var(--color-surface2));
+  padding: 2px 6px;
+  border-radius: 4px;
+}
